@@ -5,7 +5,7 @@ autoseed_v2.2.py is Pythonized version (thanks Claude Sonnet) of the script that
 it can take longer sequences as input, converting them to 2 bit encoded bitstream, and can detect longer seeds by using seedextender, which extends shorter seeds.
 
 included are also test files for Autoseed_v2.2.py. Using the two .seq files as input with command
-./autoseed_v2.2.py 80bpshuffled.seq STARRseq_promoter_80bp.seq 5 8 100 4 100 0.35 1 0.20
+./autoseed_v2.2.py 80bpshuffled.seq STARRseq_promoter_80bp.seq 5 8 100 4 100 0.35 1 0.25
 should generate the .svg file in few minutes, with the enriched human promoter logos from GP5d colorectal carcinoma cells, 
 the test signal sequences are derived from random sequences as described in Sahu et al. Nature Genetics, 2022.
 
